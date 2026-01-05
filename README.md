@@ -12,13 +12,13 @@
 ## Installation
 
 ```bash
-npm install sellauth-ts
+npm install DaDixis/sellauth-node-sdk
 ```
 
 ## Initialization
 
 ```typescript
-import { SellAuthClient } from 'sellauth-ts';
+import { SellAuthClient } from 'sellauth-node-sdk';
 
 // Initialize the client with your API token
 const client = new SellAuthClient("YOUR_API_KEY_HERE");

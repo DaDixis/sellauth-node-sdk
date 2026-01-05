@@ -1,5 +1,5 @@
 {
-  "name": "sellauth-ts",
+  "name": "sellauth-node-sdk",
   "version": "0.1.1",
   "description": "TypeScript wrapper for the SellAuth API",
   "main": "dist/client.js",
