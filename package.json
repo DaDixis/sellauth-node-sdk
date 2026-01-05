@@ -1,0 +1,29 @@
+{
+  "name": "sellauth-ts",
+  "version": "0.1.1",
+  "description": "TypeScript wrapper for the SellAuth API",
+  "main": "dist/client.js",
+  "types": "dist/client.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "sellauth",
+    "api",
+    "wrapper",
+    "typescript"
+  ],
+  "author": "Useless",
+  "license": "MIT",
+  "dependencies": {
+    "form-data": "^4.0.0",
+    "node-fetch": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^5.0.0",
+    "@types/node-fetch": "^2.6.2",
+    "@types/form-data": "^2.5.0"
+  }
+}
